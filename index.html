@@ -11,7 +11,6 @@
            ROOT VARIABLES — MODERN TECHNICAL THEME
            ============================================= */
         :root {
-            /* Brand palette */
             --primary: #7c3aed;
             --primary-light: #a78bfa;
             --primary-dark: #5b21b6;
@@ -21,7 +20,6 @@
             --error: #f87171;
             --warning: #fbbf24;
 
-            /* Surfaces */
             --bg-primary: #0a0a12;
             --bg-secondary: #12121c;
             --bg-tertiary: #1a1a2e;
@@ -30,28 +28,23 @@
             --card-bg: #141428;
             --card-border: rgba(124, 58, 237, 0.18);
 
-            /* Text */
             --text-primary: #f1f0ff;
             --text-secondary: #a5a0c8;
             --text-muted: #6b6890;
 
-            /* Effects */
             --gradient-primary: linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%);
             --gradient-accent: linear-gradient(135deg, #f472b6 0%, #7c3aed 100%);
-            --gradient-glow: linear-gradient(135deg, rgba(124,58,237,0.15), rgba(6,182,212,0.15));
             --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
             --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
             --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.5);
             --shadow-glow: 0 0 40px rgba(124, 58, 237, 0.25);
 
-            /* Layout */
             --header-bg: rgba(10, 10, 18, 0.85);
             --header-sticky-bg: rgba(10, 10, 18, 0.95);
             --radius-sm: 8px;
             --radius-md: 14px;
             --radius-lg: 20px;
 
-            /* Home */
             --home-bg: #0a0a12;
         }
 
@@ -77,9 +70,6 @@
             --home-bg: linear-gradient(135deg, #f8f7fc 0%, #ede9fe 100%);
         }
 
-        /* =============================================
-           RESET & BASE
-           ============================================= */
         * {
             margin: 0;
             padding: 0;
@@ -107,7 +97,6 @@
             color: #fff;
         }
 
-        /* Scrollbar */
         ::-webkit-scrollbar { width: 8px; }
         ::-webkit-scrollbar-track { background: var(--bg-primary); }
         ::-webkit-scrollbar-thumb {
@@ -115,9 +104,6 @@
             border-radius: 10px;
         }
 
-        /* =============================================
-           THEME TOGGLE
-           ============================================= */
         .theme-toggle {
             background: var(--surface);
             border: 1px solid var(--card-border);
@@ -139,9 +125,6 @@
             transform: rotate(20deg);
         }
 
-        /* =============================================
-           CUSTOM CURSOR
-           ============================================= */
         .cursor-dot {
             width: 6px;
             height: 6px;
@@ -173,9 +156,6 @@
             background: rgba(244, 114, 182, 0.08);
         }
 
-        /* =============================================
-           HEADER
-           ============================================= */
         header {
             position: fixed;
             top: 0; left: 0;
@@ -240,9 +220,6 @@
         }
         .menu-toggle:hover { border-color: var(--primary); }
 
-        /* =============================================
-           NAVIGATION
-           ============================================= */
         .nav {
             position: fixed;
             top: 0;
@@ -303,9 +280,6 @@
             border-color: var(--error);
         }
 
-        /* =============================================
-           SECTION COMMON
-           ============================================= */
         section {
             padding: 5rem 6%;
             display: flex;
@@ -343,9 +317,6 @@
             max-width: 650px;
         }
 
-        /* =============================================
-           HOME
-           ============================================= */
         .home {
             background: var(--home-bg);
             position: relative;
@@ -479,7 +450,6 @@
             background: rgba(124, 58, 237, 0.06);
         }
 
-        /* Profile */
         .profile-img-container {
             flex: 1;
             display: flex;
@@ -532,7 +502,6 @@
         }
         .profile-img:hover { transform: scale(1.03); }
 
-        /* Floating tech tags around profile */
         .tech-tag {
             position: absolute;
             font-family: 'JetBrains Mono', monospace;
@@ -551,9 +520,6 @@
         .tech-tag:nth-child(3) { bottom: 10px; left: -10px; animation-delay: 1s; }
         .tech-tag:nth-child(4) { top: 40%; left: -24px; animation-delay: 1.5s; }
 
-        /* =============================================
-           ABOUT
-           ============================================= */
         .about { background: var(--bg-secondary); }
         .about-grid {
             display: grid;
@@ -613,9 +579,6 @@
             margin-top: 0.2rem;
         }
 
-        /* =============================================
-           RESUME SECTION
-           ============================================= */
         .resume-section {
             background: var(--bg-primary);
             text-align: left;
@@ -655,9 +618,6 @@
             box-shadow: 0 10px 28px rgba(124, 58, 237, 0.5);
         }
 
-        /* =============================================
-           EDUCATION
-           ============================================= */
         .education { background: var(--bg-secondary); }
         .edu-timeline {
             position: relative;
@@ -715,9 +675,6 @@
             margin-top: 0.3rem;
         }
 
-        /* =============================================
-           SKILLS
-           ============================================= */
         .skills { background: var(--bg-primary); }
         .skills-grid {
             display: grid;
@@ -785,9 +742,6 @@
             font-size: 0.8rem;
         }
 
-        /* =============================================
-           INTERNSHIPS
-           ============================================= */
         .internships { background: var(--bg-secondary); }
         .intern-grid {
             display: grid;
@@ -837,9 +791,6 @@
             color: var(--text-secondary);
         }
 
-        /* =============================================
-           PROJECTS
-           ============================================= */
         #projects { background: var(--bg-primary); }
         .projects-grid {
             display: grid;
@@ -970,9 +921,6 @@
             box-shadow: 0 4px 14px rgba(124, 58, 237, 0.35);
         }
 
-        /* =============================================
-           CERTIFICATIONS & ACHIEVEMENTS
-           ============================================= */
         .certifications, .achievements { background: var(--bg-secondary); }
         .cert-list, .achieve-list { list-style: none; }
         .cert-list li, .achieve-list li {
@@ -1034,9 +982,6 @@
             justify-content: center;
         }
 
-        /* =============================================
-           CONTACT
-           ============================================= */
         .contact {
             background: var(--bg-primary);
             position: relative;
@@ -1106,7 +1051,6 @@
         }
         .contact-card a:hover { color: var(--secondary); }
 
-        /* Contact Form */
         .contact-form {
             background: var(--card-bg);
             border: 1px solid var(--card-border);
@@ -1211,9 +1155,6 @@
             display: block;
         }
 
-        /* =============================================
-           THANKS & FOOTER
-           ============================================= */
         .thanks {
             background: var(--bg-secondary);
             color: var(--text-primary);
@@ -1239,9 +1180,6 @@
             border-top: 1px solid var(--card-border);
         }
 
-        /* =============================================
-           RESPONSIVE
-           ============================================= */
         @media (max-width: 1024px) {
             .about-grid { grid-template-columns: 1fr; }
             .intern-grid { grid-template-columns: 1fr; }
@@ -1285,11 +1223,9 @@
     </style>
 </head>
 <body>
-    <!-- Custom cursor -->
     <div class="cursor-dot"></div>
     <div class="cursor-outline"></div>
 
-    <!-- Header -->
     <header>
         <div class="header-container">
             <div class="header-left">
@@ -1308,7 +1244,6 @@
         </div>
     </header>
 
-    <!-- Navigation -->
     <nav id="nav-menu" class="nav">
         <div class="close-btn" id="close-menu"><i class="fas fa-times"></i></div>
         <ul>
@@ -1325,9 +1260,6 @@
         </ul>
     </nav>
 
-    <!-- =============================================
-         HOME
-         ============================================= -->
     <section id="home" class="home">
         <div class="home-container">
             <div class="intro">
@@ -1354,9 +1286,6 @@
         </div>
     </section>
 
-    <!-- =============================================
-         ABOUT
-         ============================================= -->
     <section id="about" class="about">
         <h2>About Me</h2>
         <div class="about-grid">
@@ -1385,9 +1314,6 @@
         </div>
     </section>
 
-    <!-- =============================================
-         RESUME
-         ============================================= -->
     <section id="resume" class="resume-section">
         <h2>Resume</h2>
         <p>Click below to view or download my latest resume with all my experiences, skills, projects, and achievements.</p>
@@ -1396,9 +1322,6 @@
         </button>
     </section>
 
-    <!-- =============================================
-         EDUCATION
-         ============================================= -->
     <section id="education" class="education">
         <h2>Education</h2>
         <div class="edu-timeline">
@@ -1415,9 +1338,6 @@
         </div>
     </section>
 
-    <!-- =============================================
-         SKILLS
-         ============================================= -->
     <section id="skills" class="skills">
         <h2>Technical Skills</h2>
         <p class="section-subtitle">A toolkit built through academic projects, internships, and competitive programming.</p>
@@ -1457,9 +1377,6 @@
         </div>
     </section>
 
-    <!-- =============================================
-         INTERNSHIPS
-         ============================================= -->
     <section id="internships" class="internships">
         <h2>Internships</h2>
         <div class="intern-grid">
@@ -1479,7 +1396,7 @@
     </section>
 
     <!-- =============================================
-         PROJECTS
+         PROJECTS — COMPLETE FROM RESUME
          ============================================= -->
     <section id="projects">
         <h2>Projects</h2>
@@ -1518,9 +1435,30 @@
                 </div>
                 <div class="project-desc">
                     <ul>
-                        <li>Evaluated 11 augmentation strategies using ResNet-18 across 54,305 images and 38 classes.</li>
+                        <li>Evaluated 11 augmentation strategies using ResNet-18 across <strong>54,305 images</strong> and <strong>38 classes</strong>.</li>
                         <li>Achieved <strong style="color:var(--success);">98.46% test accuracy</strong> with CutMix, validating results through statistical testing.</li>
                         <li>Conducted controlled empirical study with rigorous evaluation methodology.</li>
+                    </ul>
+                </div>
+                <div class="project-demo">
+                    <button onclick="window.open('https://github.com/Mithra-J', '_blank')"><i class="fab fa-github"></i> GitHub</button>
+                </div>
+            </div>
+
+            <!-- Library Management -->
+            <div class="project-card">
+                <div class="project-header">
+                    <div class="project-icon"><i class="fas fa-book"></i></div>
+                    <strong>Library Management System</strong>
+                </div>
+                <div class="project-tags">
+                    <span>Spring Boot</span><span>MySQL</span><span>REST APIs</span>
+                </div>
+                <div class="project-desc">
+                    <ul>
+                        <li>Developed REST APIs for book management using Spring Boot.</li>
+                        <li>Integrated MySQL for persistent storage and efficient query handling.</li>
+                        <li>Designed clean, scalable backend architecture following REST best practices.</li>
                     </ul>
                 </div>
                 <div class="project-demo">
@@ -1547,27 +1485,6 @@
                 </div>
                 <div class="project-demo">
                     <button onclick="window.open('https://github.com/Mithra-J/StayNotified', '_blank')"><i class="fab fa-github"></i> GitHub Repo</button>
-                </div>
-            </div>
-
-            <!-- Library Management -->
-            <div class="project-card">
-                <div class="project-header">
-                    <div class="project-icon"><i class="fas fa-book"></i></div>
-                    <strong>Library Management System</strong>
-                </div>
-                <div class="project-tags">
-                    <span>Spring Boot</span><span>MySQL</span><span>REST APIs</span>
-                </div>
-                <div class="project-desc">
-                    <ul>
-                        <li>Developed REST APIs for book management using Spring Boot.</li>
-                        <li>Integrated MySQL for persistent storage and efficient query handling.</li>
-                        <li>Designed clean, scalable backend architecture following REST best practices.</li>
-                    </ul>
-                </div>
-                <div class="project-demo">
-                    <button onclick="window.open('https://github.com/Mithra-J', '_blank')"><i class="fab fa-github"></i> GitHub</button>
                 </div>
             </div>
 
@@ -1616,7 +1533,7 @@
     </section>
 
     <!-- =============================================
-         CERTIFICATIONS
+         CERTIFICATIONS — COMPLETE FROM RESUME
          ============================================= -->
     <section id="certifications" class="certifications">
         <h2>Certifications</h2>
@@ -1635,7 +1552,7 @@
     </section>
 
     <!-- =============================================
-         ACHIEVEMENTS
+         ACHIEVEMENTS — COMPLETE FROM RESUME + RESEARCH
          ============================================= -->
     <section id="achievements" class="achievements">
         <h2>Achievements &amp; Leadership</h2>
@@ -1650,9 +1567,6 @@
         </ul>
     </section>
 
-    <!-- =============================================
-         CONTACT
-         ============================================= -->
     <section id="contact" class="contact">
         <h2>Contact</h2>
         <div class="contact-content">
@@ -1677,9 +1591,18 @@
                     <div class="contact-label">GitHub</div>
                     <a href="https://github.com/Mithra-J" target="_blank">Mithra-J</a>
                 </div>
+                <div class="contact-card">
+                    <i class="fas fa-code"></i>
+                    <div class="contact-label">LeetCode</div>
+                    <a href="https://leetcode.com/u/mithraacct/" target="_blank">mithraacct</a>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-globe"></i>
+                    <div class="contact-label">Portfolio</div>
+                    <a href="https://mithra-j-portfolio.netlify.app/" target="_blank">mithra-j-portfolio.netlify.app</a>
+                </div>
             </div>
 
-            <!-- Contact Form -->
             <div class="contact-form">
                 <h3><i class="fas fa-paper-plane" style="color:var(--primary-light);margin-right:6px;"></i>Send me a message</h3>
                 <form name="contact" method="POST" netlify>
@@ -1702,9 +1625,6 @@
         </div>
     </section>
 
-    <!-- =============================================
-         THANKS
-         ============================================= -->
     <section id="thanks" class="thanks">
         <h2>Thanks for visiting!</h2>
         <p>I appreciate your time in reviewing my portfolio. Looking forward to future collaborations and building something great together.</p>
@@ -1715,9 +1635,6 @@
     </footer>
 
     <script>
-        /* =============================================
-           CUSTOM CURSOR
-           ============================================= */
         const cursorDot = document.querySelector('.cursor-dot');
         const cursorOutline = document.querySelector('.cursor-outline');
         const hoverTargets = document.querySelectorAll('a, button, .project-card, .skill-card, .stat-card, .intern-card, .contact-card, .edu-item');
@@ -1734,16 +1651,10 @@
             el.addEventListener('mouseleave', () => cursorOutline.classList.remove('hover'));
         });
 
-        /* =============================================
-           STICKY HEADER
-           ============================================= */
         window.addEventListener('scroll', () => {
             document.querySelector('header').classList.toggle('sticky', window.scrollY > 20);
         });
 
-        /* =============================================
-           MOBILE MENU
-           ============================================= */
         const mobileMenu = document.getElementById('mobile-menu');
         const navMenu = document.getElementById('nav-menu');
         const closeMenu = document.getElementById('close-menu');
@@ -1763,9 +1674,6 @@
             });
         });
 
-        /* =============================================
-           THEME TOGGLE
-           ============================================= */
         const themeToggle = document.getElementById('theme-toggle');
         const themeIcon = themeToggle.querySelector('i');
         const savedTheme = localStorage.getItem('theme') ||
@@ -1790,9 +1698,6 @@
             }
         });
 
-        /* =============================================
-           SCROLL ANIMATIONS
-           ============================================= */
         function checkScroll() {
             const sections = document.querySelectorAll('section:not(.home)');
             const listItems = document.querySelectorAll(
@@ -1813,9 +1718,6 @@
         window.addEventListener('load', checkScroll);
         window.addEventListener('scroll', checkScroll);
 
-        /* =============================================
-           CONTACT FORM HANDLING
-           ============================================= */
         const contactForm = document.querySelector('form[name="contact"]');
         const formStatus = document.getElementById('form-status');
         if (contactForm) {
